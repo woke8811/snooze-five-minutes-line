@@ -19,6 +19,8 @@ assert TEXT.strip() == TEXT
 def main():
     # Revision: plead first, punchline last, one breath throughout.
     assert "five more minutes" in TEXT, "the ask must be explicit"
+    assert TEXT.endswith("anymore."), "punchline must land last"
+    assert TEXT.count("—") == 1, "one dash, one breath"
     assert 1 <= len(TEXT) <= CAP, f"{len(TEXT)} chars over cap {CAP}"
     print(f"snooze-five-minutes-line: {len(TEXT)}/{CAP} chars")
     os.makedirs("/output", exist_ok=True)
